@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset ="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1 id="title">Survey Form</h1>
+  <p id="description">Help us improve this platform</p>
+  <form id="survey-form" method="post" action="#">
+   <div class="form-group">
+    <label id="name-label">Name: </label><input id="name" type="text" placeholder="Enter your name..." required>
+   </div>
+  <div class="form-group">
+    <label id="email-label">Email: </label><input id="email" type="email" placeholder="Enter your email..." required>
+  </div>
+  <div class="form-group">
+    <label id="number-label">Number: </label><input id="number" type="number"  placeholder="Enter your number..." min="0" max="13" pattern="[0-9]{11,13}" required>
+  </div>
+  <div class="form-group">
+    <select id="dropdown">
+      <option value="">How often do you use our platform?</option>
+      <option value="1">Daily</option>
+      <option value="2">Weekly</option>
+      <option value="3">Monthly</option>
+      <option value="4">Rarely</option>
+    </select>
+  </div>
+  <div class="form-group">
+    <p> How satisfied are you with our service?</p>
+  <label class="radio-option">
+  <input type="radio" name="satisfaction" value="option1"> Very Satisfied
+</label>
+<label class="radio-option">
+  <input type="radio" name="satisfaction" value="option2"> Satisfied
+</label>
+<label class="radio-option">
+  <input type="radio" name="satisfaction" value="option3"> Neutral
+</label>
+<label class="radio-option">
+  <input type="radio" name="satisfaction" value="option4"> Very Unsatisfied
+</label>
+  </div>
+  <div class="form-group">
+  <p>Reasons you use our platform (Select all that apply)</p>
+  <label class="checkbox"><input type="checkbox" value="convenience"> Convenience</label>
+  <label class="checkbox"><input type="checkbox" value="recommendations"> Recommendations</label>
+  <label class="checkbox"><input type="checkbox" value="interface"> User-friendly interface</label>
+  <label class="checkbox"><input type="checkbox" value="support"> Friendly customer support</label>
+</div>
+  <div class="form-group">
+    <p>Do you have any suggestions for improvement</p>
+    <textarea id="textarea" name="suggestions" rows="4" cols="50" placeholder="Type your feedback here..."></textarea>
+  </div>
+  <div class="form-group">
+    <input type="submit" id="submit">
+  </div>
+  </form>
+</body>
+</html>
